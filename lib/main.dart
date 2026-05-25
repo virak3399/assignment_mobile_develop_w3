@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
 //Ex1
 
-void main() {
-  runApp(
-    const MaterialApp(
-      home: Scaffold(
-        body: Center(
-          child: Text(
-            'Hello! My name is virak.',
-            style: TextStyle(
-              fontSize: 40,
-              color: Colors.blue
-            ),
-          ),
-        ),
-      ),
-    ),
-  );
-}
+// void main() {
+//   runApp(
+//     const MaterialApp(
+//       home: Scaffold(
+//         body: Center(
+//           child: Text(
+//             'Hello! My name is virak.',
+//             style: TextStyle(
+//               fontSize: 40,
+//               color: Colors.blue
+//             ),
+//           ),
+//         ),
+//       ),
+//     ),
+//   );
+// }
 //Ex2
 // void main() {
 //   runApp(
@@ -79,42 +79,81 @@ void main() {
 //   );
 // }
  //Ex4
-// void main() {
-//   runApp(
-//     MaterialApp(
-//       home: Scaffold(
-//         backgroundColor: Colors.blueGrey[50],
-//         body: Center(
-//           child: Column(
-//             mainAxisAlignment: MainAxisAlignment.center,
-//             children: [
-//               Container(
-//                 width: 120,
-//                 height: 120,
-//                 decoration: const BoxDecoration(
-//                   color: Colors.blue,
-//                   shape: BoxShape.circle,
-//                 ),
-//                 child: const Icon(Icons.person, color: Colors.white, size: 60),
-//               ),
 
-//               const SizedBox(height: 20),
 
-//               const Text(
-//                 'Welcome',
-//                 style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
-//               ),
+void main() {
+  runApp(
+    MaterialApp(
+      debugShowCheckedModeBanner: false,
 
-//               const SizedBox(height: 10),
+      home: Scaffold(
+        backgroundColor: Colors.grey[200],
 
-//               const Text(
-//                 'Flutter Practice App',
-//                 style: TextStyle(fontSize: 18),
-//               ),
-//             ],
-//           ),
-//         ),
-//       ),
-//     ),
-//   );
-// }
+        body: Center(
+          child: Container(
+            width: 300,
+            padding: const EdgeInsets.all(20),
+
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(20),
+            ),
+
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                
+                Container(
+                  width: 100,
+                  height: 100,
+
+                  decoration: const BoxDecoration(
+                    color: Colors.blue,
+                    shape: BoxShape.circle,
+                  ),
+
+                  
+                ),
+
+                const SizedBox(height: 20),
+
+                // Student Name
+                const Text(
+                  'Man rithvirak',
+                  style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
+                ),
+
+                const SizedBox(height: 10),
+
+                // Student Info
+                const Text(
+                  'Mobile Development Student',
+                  textAlign: TextAlign.center,
+
+                  style: TextStyle(fontSize: 18, color: Colors.grey),
+                ),
+
+                const SizedBox(height: 20),
+
+                
+                Container(
+                  padding: const EdgeInsets.all(10),
+
+                  decoration: BoxDecoration(
+                    color: Colors.blue[50],
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+
+                  child: const Text(
+                    'Student ID: IDTB110178',
+                    style: TextStyle(fontSize: 16),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    ),
+  );
+}
